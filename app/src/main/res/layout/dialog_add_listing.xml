@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etAdTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="عنوان الإعلان (مثلاً: ثلاجة أو عرض دلالة)"
+        android:inputType="text" />
+
+    <Spinner
+        android:id="@+id/spAdCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/etAdPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="السعر (مثلاً: 250,000 جنيه أو تواصل)"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etAdCity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="المدينة (مثلاً: الخرطوم، سنار)"
+        android:inputType="text"
+        android:text="الخرطوم" />
+</LinearLayout>
